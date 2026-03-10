@@ -1,6 +1,7 @@
 # Awesome-Prompt-Injection-Taxonomies
 List of Prompt Injection Taxonomies 
 
+https://github.com/Hellsender01/prompt-injection-taxonomy
 
 https://assets.crowdstrike.com/is/content/crowdstrikeinc/Prompt-Injection-Taxonomy-Posterpdf, https://www.crowdstrike.com/en-us/resources/infographics/taxonomy-of-prompt-injection-methods/
 
